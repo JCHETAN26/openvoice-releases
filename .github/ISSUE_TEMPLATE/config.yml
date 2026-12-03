@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guides and troubleshooting
+    url: https://github.com/JCHETAN26/openvoice-releases#help
+    about: Most install questions are answered in the macOS, Windows and Linux guides.

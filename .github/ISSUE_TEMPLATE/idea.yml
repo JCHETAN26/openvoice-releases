@@ -1,0 +1,16 @@
+name: Idea or request
+description: Something you'd like OpenVoice to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to say or do?
+      placeholder: 'I want to say "reply to the last email with thanks" in Gmail.'
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Your computer
+      options: [macOS, Windows, Linux]

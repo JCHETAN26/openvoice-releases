@@ -1,0 +1,51 @@
+name: Something doesn't work
+description: Report a bug in dictation, commands, hands-free or installation.
+labels: [bug]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Your computer
+      options:
+        - macOS
+        - Windows 11
+        - Windows 10
+        - Linux (X11)
+        - Linux (Wayland)
+        - Linux (not sure which session)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OpenVoice version
+      description: In the menu-bar or tray menu, under "Check for Updates…", or from the file you downloaded.
+      placeholder: "0.1.3"
+  - type: dropdown
+    id: area
+    attributes:
+      label: What were you doing?
+      options:
+        - Installing or first launch
+        - Dictation (holding the dictation key)
+        - A command (holding the command key)
+        - Hands-free ("Nova, …")
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you said (word for word if you can), which app was in front, what you expected, and what happened instead.
+      placeholder: |
+        Said: "click Sign in" on github.com in Chrome
+        Expected: it clicks Sign in
+        Happened: "not found: "Sign in" in Google Chrome"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots, or the text shown in the menu, help a lot. Please don't attach recordings of private conversations.
